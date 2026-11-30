@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-rtk",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -8,7 +8,7 @@
   },
   "bb": {
     "name": "Rtk",
-    "description": "Agent-invoked shell tool \u2014 rewrites commands through the external rtk CLI for filtered output (unrestricted shell).",
+    "description": "Agent-invoked shell tool — rewrites commands through the external rtk CLI for filtered output (unrestricted shell).",
     "branding": {
       "icon": "Zap"
     },
